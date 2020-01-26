@@ -10,8 +10,8 @@
 | RX | D2 | 4
 | Relay | D1 | 5 | high active
 | LED | D4 | 2 | low active, board LED to Vcc
-| Free | D0!, D6...D8, A0 | 12...13, 15, 16!, A0
-*Note: ! = do not support all functions. See ESP docs
+| SW | D0 | 16 | no internal pullup
+| Free | D6...D8, A0 | 12...13, 15, A0
 
 ### ESP32 Pinout on Board 'NodeMCU-32S':
 
@@ -26,4 +26,9 @@
 | LED | 2 | high active, board LED to GND
 | Free | (9...10), 12...19, 21...27, 32...35, (36, 39)
 | NotUse | 1, 3, 6..8, (9...10), 11, (36, 39)
+
 *Note: () = depends on board*
+
+# Current-Loop-Interface
+
+![](img/TelexSchematics.png)
