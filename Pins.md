@@ -2,33 +2,40 @@
 
 ### ESP8266 Pinout on Board 'Wemos D1 mini (pro)':
 
-<img src="img/WemosD1mini.jpg" width="240px" align="right">
+[ESP8266 Pinouts](https://randomnerdtutorials.com/esp8266-pinout-reference-gpios/)
 
 | Function | Name | GPIO | Comment |
 | --- | --- | --- | --- |
-| TX | D3 | 0 | with pullup, boot
-| RX | D2 | 4
-| Relay | D1 | 5 | high active
+| TXD | D1 | 5
+| RXD | D3 | 0 | internal pullup, boot
+| RLY | D2 | 4 | high active
 | LED | D4 | 2 | low active, board LED to Vcc
-| SW | D0 | 16 | no internal pullup
-| Free | D6...D8, A0 | 12...13, 15, A0
+| ONS | D0 | 16 | NO internal pullup, optional
+| Free | D5...D8, A0 | 14, 12, 13, 15, ADC0
+
+*Note: D8 has internal pulldown, D0 has no internal pullup/down*
 
 ### ESP32 Pinout on Board 'NodeMCU-32S':
 
-<img src="img/NodeMCU-32S.jpg" width="240px" align="right">
-<img src="img/ESP32wrover.jpg" width="240px" align="right">
+[ESP32 Pinouts](https://randomnerdtutorials.com/esp32-pinout-reference-gpios/)
 
 | Function | GPIO | Comment |
 | --- | --- | --- |
-| TX | 0 | with pullup, boot, board Button
-| RX | 5
-| Relay | 4 | high active
+| TXD | 4
+| RXD | 0 | internal pullup, boot, board Button
+| RLY | 12 | high active
 | LED | 2 | high active, board LED to GND
-| Free | (9...10), 12...19, 21...27, 32...35, (36, 39)
-| NotUse | 1, 3, 6..8, (9...10), 11, (36, 39)
+| Free | 5, 13...19, 21...27, 32...33, (34, 35, 36, 39 readonly)
+| NotUse | 1, 3, 6...11
 
-*Note: () = depends on board*
+### ESP32 Pinout on Board 'ESP32 Pico':
 
-# Current-Loop-Interface
+[ESP32 Pico Pinout](https://docs.zerynth.com/latest/official/board.zerynth.esp32_pico_v4/docs/index.html)
 
-![](img/TelexSchematics.png)
+### ESP32wrover Pinout on Board 'TTGO-Koala V1.0':
+
+[ESP32wrover Pinout](http://ae01.alicdn.com/kf/HTB19uOebtfvK1RjSspoq6zfNpXaG.jpg_q50.jpg)
+
+| Function | GPIO | Comment |
+| --- | --- | --- |
+| NotUse | 16, 17

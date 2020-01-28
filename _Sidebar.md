@@ -13,3 +13,4 @@
 ### Hardware
 
 * [ESP Pins](Pins)
+* [Electronic](Electronic)
