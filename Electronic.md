@@ -2,5 +2,6 @@
 
 ### Current-Loop-Interface
 
-![](img/TelexSchematics.png)
-OLD VERSION! NEW AT WORK...
+![](img/CurrentLoopInterface.png)
+
+*Note: TXD and RXD have to be inverted in software*
