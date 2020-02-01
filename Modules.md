@@ -17,7 +17,7 @@ Converter between Baudot-Murray-code and ASCII.
 
 Handles TTY data and Baudot-Murray conversion to/from ASCII.
 
-### screen
+### term
 
 This example code gets inputs from stdin (keyboard), convert it to Baudot-Murray-code and send it to software TTY. All inputs to software TTY are converted to ASCII and put to stdout (screen).
 Can be used over USB-serial-cable to test the connection to a teletype.
@@ -29,4 +29,3 @@ This example code gets inputs from socket, convert it to Baudot-Murray-code and 
 ### debug_pc.machine / test_pc
 
 Mock up to test and debug machine behavior on a PC with CPython
-

@@ -13,7 +13,7 @@
 | ONS | D0 | 16 | NO internal pullup, optional
 | Free | D5...D8, A0 | 14, 12, 13, 15, ADC0
 
-*Note: D8 has internal pulldown, D0 has no internal pullup/down*
+> Note: D8 has internal pulldown, D0 has no internal pullup/down
 
 ### ESP32 Pinout on Board 'NodeMCU-32S':
 
@@ -38,4 +38,5 @@
 
 | Function | GPIO | Comment |
 | --- | --- | --- |
+| LED | 5 | high active, board LED (green) to GND
 | NotUse | 16, 17
