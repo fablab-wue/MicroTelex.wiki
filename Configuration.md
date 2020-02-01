@@ -4,7 +4,7 @@ All configuration of the Telex state machine is placed in a Json file (telex.jso
 
 *Note: the rules for Json must be used strictly.*
 
-### ESP Pinout
+### Configuration Name
 
 The name entry os for description of the config file
 
