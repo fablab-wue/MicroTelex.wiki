@@ -30,7 +30,10 @@
 
 ### ESP32 Pinout on Board 'ESP32 Pico':
 
-[ESP32 Pico Pinout](https://docs.zerynth.com/latest/official/board.zerynth.esp32_pico_v4/docs/index.html)
+![](https://dl.espressif.com/dl/schematics/pictures/esp32-pico-kit-v4.jpeg)
+*Source: espressif.com*
+
+[ESP32 Pico Documentation]( http://esp-idf.readthedocs.io/en/latest/get-started/get-started-pico-kit.html#get-started-pico-kit-v4-board-front)
 
 ### ESP32wrover Pinout on Board 'TTGO-Koala V1.0':
 
