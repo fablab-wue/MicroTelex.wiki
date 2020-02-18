@@ -1,4 +1,4 @@
-# Electronic
+# Teletype Electronic
 
 ### Regulated Current Loop Interface for full TW39
 
@@ -8,7 +8,7 @@ Only a power supply with 5V and >60V is needed. The 3V3 comes from the ESP board
 
 *Status: tested and working*
   
-![](img/CurrentLoopInterface.png)
+<img src="img/E_LOOP_REG.png" width="578px">  
 
 > Note: TXD and RXD have to be inverted in software
 
@@ -28,7 +28,7 @@ If need a relay to power on the teletype motor, use relay transistor parts from 
 
 *Status: not fully tested yet*
   
-![](img/SimpleInterface.png)
+<img src="img/E_LOOP_SIMPLE.png" width="599px">  
 
 Opto coupler Receiver:
 - PC817
@@ -98,11 +98,11 @@ Some teletypes have an optional V.10 interface like the TeKaDe FS200Z / FS220Z. 
 
 The hack with the diodes is to loop back typed characters to FS200 (local echo). With this change and duplex switch set to HDx the own typed text is printed in red and the text from the ESP is printed in black.
 
-For FS200Z / FS220Z images see https://johanneskok.com/collection_rtty/FS200/examples/gallery-in-page.html
+For FS200Z / FS220Z images see [johanneskok.com](https://johanneskok.com/collection_rtty/FS200/examples/gallery-in-page.html)
 
 *Status: partly tested*
   
-![](img/V10Interface.png)
+<img src="img/E_V10.png" width="484px">  
 
 > Note: TXD and RXD have to be NOT inverted in software. ONS have to be inverted
 
@@ -119,3 +119,34 @@ For FS200Z / FS220Z images see https://johanneskok.com/collection_rtty/FS200/exa
 | E* | 7, 9, 11, (12, 13, 14) | Ground
 
 *) Pins on 25 pin Sub-D male plug.
+
+___
+
+# Additional Electronic
+
+### Powering the ESP
+
+<img src="img/E_POWER.png" width="193px">  
+
+<img src="img/E_DC_DC.png" width="120px">  
+
+___
+
+### Relay
+  
+<img src="img/E_RELAY.png" width="392px">  
+
+___
+
+### Status LED
+  
+<img src="img/E_LED_AH.png" width="256px">  
+
+<img src="img/E_LED_AL.png" width="256px">  
+
+___
+
+### Switch
+  
+<img src="img/E_SW.png" width="290px">  
+
