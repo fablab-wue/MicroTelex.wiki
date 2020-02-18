@@ -16,7 +16,7 @@ Only a power supply with 5V and >60V is needed. The 3V3 comes from the ESP board
 
 ___
 
-### Simple Current Loop Interface
+### Simple Current Loop Interface with Standard Components
 
 This example is more simple but fit all you need to communicate with a teletype without a FSG (dialing device).
 
@@ -29,6 +29,62 @@ If need a relay to power on the teletype motor, use relay transistor parts from 
 *Status: not fully tested yet*
   
 ![](img/SimpleInterface.png)
+
+Opto coupler Receiver:
+- PC817
+- LTV817
+- PC816
+- LTV816
+- any opto coupler with CTR >50%
+
+___
+
+### Simple Current Loop Interface with Selected Components (Variant 1)
+
+TODO Drawing
+
+##### Components
+
+Bridge Rectifier:
+- any with >80V
+
+Opto coupler Receiver:
+- PC817, LTV817
+- any opto coupler with CTR >50%
+
+Opto coupler Transmitter:
+- TLP627 (Darlington, Vce:300V, CTR: 1000%)
+
+___
+
+### Simple Current Loop Interface with Selected Components (Variant 2)
+
+TODO Drawing
+
+##### Components
+
+Opto coupler Receiver:
+- PC814, LTV814
+- TLP620, SFH620, SFH6206
+
+Opto coupler Transmitter:
+- xxx (AC, Vce:300V, CTR: )
+
+
+### Double Current Loop (Doppelstrom)
+
+TODO Drawing
+
+##### Components
+
+Opto coupler Receiver:
+- PC817, LTV817
+- any opto coupler with CRT >50%
+  R=2x 10k serial + Diode
+
+Opto coupler Transmitter:
+- AQW210 (H-Bridge)
+  R=1k at Vcc and GND, TODO
 
 ___
 
