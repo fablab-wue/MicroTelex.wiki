@@ -6,7 +6,7 @@
 
 1. Start a tool which supports download Python files to ESP like "[uPyCraft](https://github.com/DFRobot/uPyCraft)" or "[mpfshell](https://github.com/wendlers/mpfshell)" or "rshell" or "pycom"-plugin for VS-Code
 
-2. Adapt the "telex.py" file to fit your ESP pinout and TTY settings. See wiki page [Configuration](Configuration)
+2. Adapt the "telex.json" and "networks.json" file to fit your ESP pinout and TTY settings. See wiki page [Configuration](Configuration)
 
 3. Download all Python (\*.py) and JSON (\*.json) files from folder "/workSpace" to ESP.
 
@@ -18,4 +18,4 @@
         import term
         term.run()
 
-    This example code gets inputs from stdin (keyboard), convert it to Baudot-Murray-code and send it to software TTY. All inputs to software TTY are converted to ASCII and put to stdout (screen).
+    This example code gets inputs from stdin (keyboard), convert it to Baudot-Murray-code and send it to software TTY. All inputs from software TTY are converted to ASCII and printed to stdout (screen).
