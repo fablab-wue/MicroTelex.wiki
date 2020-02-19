@@ -12,7 +12,7 @@ If need a relay to power on the teletype motor, use relay transistor parts from 
 
 *Status: not fully tested yet*
   
-<img src="img/E_LOOP_SIMPLE.png" width="599px">  
+<img src="img/E_LOOP_SCL_STD.png" width="599px">  
 
 > Note: TXD have to be NOT inverted and RXD have to be inverted in software
 

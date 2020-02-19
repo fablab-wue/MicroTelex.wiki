@@ -6,7 +6,7 @@ Rare teletypes (like Siemens T25, T36) use 'Doppelstrom' for transmitting data a
 
 For this type of machines a voltage source with plus 60V and minus 60V is needed.
 
-TODO Drawing
+<img src="img/E_LOOP_DCL.png" width="599px">  
 
 #### Components
 

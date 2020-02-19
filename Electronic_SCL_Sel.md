@@ -2,9 +2,9 @@
 
 ### Simple Current Loop Interface with Selected Components
 
-This design based on the circuit above but with a dedicated opto coupler the electronic can simplified. This design allows also a voltage source of 120V.
+This design based on the circuit [above](Electronic_SCL_Std) but with a dedicated opto coupler the electronic can simplified. This design allows also a voltage source of 120V.
 
-TODO Drawing
+<img src="img/E_LOOP_SCL_SEL.png" width="599px">  
 
 #### Components
 

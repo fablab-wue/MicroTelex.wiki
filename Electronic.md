@@ -12,7 +12,7 @@ ___
 
 [Details...](Electronic_SCL_Std)
   
-<img src="img/E_LOOP_SIMPLE.png" width="300px">  
+<img src="img/E_LOOP_SCL_STD.png" width="300px">  
 
 ___
 
@@ -20,7 +20,7 @@ ___
 
 [Details...](Electronic_SCL_Sel)
 
-TODO Drawing
+<img src="img/E_LOOP_SCL_SEL.png" width="300px">  
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 [Details...](Electronic_DCL)
 
-TODO Drawing
+<img src="img/E_LOOP_DCL.png" width="300px">  
 
 ___
 
