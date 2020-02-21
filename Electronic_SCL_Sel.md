@@ -18,3 +18,8 @@ This design based on the circuit [above](Electronic_SCL_Std) but with a dedicate
 ##### Opto coupler Transmitter:
 - TLP627 (Darlington, Vce=300V, CTR=1000%)
 
+#### PCB Layout
+
+The following schematics is identical but the components are replaced for  abetter layout on the PCB.
+
+<img src="img/E_LOOP_SCL_SEL2.png" width="400px">  
