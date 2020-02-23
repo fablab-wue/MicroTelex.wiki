@@ -16,4 +16,3 @@ For this type of machines a voltage source with plus 60V and minus 60V is needed
 
 ##### Opto coupler Transmitter:
 - AQW210 (Double AC SSR, Vl=350V, Il=120mA)
-

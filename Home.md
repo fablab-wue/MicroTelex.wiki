@@ -1,6 +1,9 @@
 <img src="img/MicroTelexLogo80.png" width="80px" align="right">
 
-# *µTx* - MicroTelex
+# ●●●⦁●● MicroTelex ●●●⦁●●
+
+![](img/IMG_0001.jpg)
+
 
 Control a historic teletype device (__Telex__) with a ESP8266 or ESP32 in __MicroPython__
 
@@ -10,7 +13,7 @@ The software is rewritten in a simpler way to support the ESP MicroPython enviro
 
 > Note: For more information about teletype codes, interfaces and timings see the wiki in project [piTelex/wiki](https://github.com/fablab-wue/piTelex/wiki)
 
-_*STATUS: STILL IN BETA PHASE*_
+_*STATUS: STILL IN BETA PHASE WITH WORKING PROTOTYPES*_
 
 ### Features and Reasons for Implementation
 
@@ -22,5 +25,8 @@ So a software UART is written to handle this requirements based on a timer inter
 TODO more text
 
 ##### Dialing
+
+Teletypes (with FSG) uses the same current loop for transmitting/receiving data and for sending dial pulses (number switch) dependent on transmitting mode.
+Therefore the software UART have to decode also dial pulses.
 
 TODO more text

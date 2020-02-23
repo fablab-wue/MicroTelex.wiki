@@ -1,5 +1,7 @@
 # ESP Pins
 
+![](img/IMG_0051.jpg)
+
 ### ESP8266 Pinout on Board 'Wemos D1 mini (pro)':
 
 [ESP8266 Pinouts](https://randomnerdtutorials.com/esp8266-pinout-reference-gpios/)

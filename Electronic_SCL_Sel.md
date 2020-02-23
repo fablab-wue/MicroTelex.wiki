@@ -2,9 +2,15 @@
 
 ### Simple Current Loop Interface with Selected Components
 
+![](img/IMG_0027.jpg)
+
 This design based on the circuit [above](Electronic_SCL_Std) but with a dedicated opto coupler the electronic can simplified. This design allows also a voltage source of 120V.
 
+*Status: tested and working*
+
 <img src="img/E_LOOP_SCL_SEL.png" width="599px">  
+
+> Note: The bridge rectifier can be skipped if you are sure you do not change poles!
 
 #### Components
 
@@ -16,10 +22,15 @@ This design based on the circuit [above](Electronic_SCL_Std) but with a dedicate
 - any opto coupler with CTR>50%
 
 ##### Opto coupler Transmitter:
-- TLP627 (Darlington, Vce=300V, CTR=1000%)
+- TLP627 (Darlington, __Vce=300V, CTR=1000%__)
 
-#### PCB Layout
+#### PCB Layout Example
 
-The following schematics is identical but the components are replaced for  abetter layout on the PCB.
+![](img/IMG_0036.jpg)
+![](img/IMG_0017.jpg)
+![](img/IMG_0019.jpg)
+
+The following schematics is identical but the components are replaced for  a better layout on the PCB.
 
 <img src="img/E_LOOP_SCL_SEL2.png" width="400px">  
+

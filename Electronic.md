@@ -1,5 +1,8 @@
 # Teletype Electronic
 
+![](img/IMG_0004.jpg) ![](img/IMG_0020.jpg)
+
+
 ### Regulated Current Loop Interface for full TW39
 
 [Details...](Electronic_RCL)
