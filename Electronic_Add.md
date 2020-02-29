@@ -25,4 +25,3 @@ ___
 ### Switch
   
 <img src="img/E_SW.png" width="290px">  
-

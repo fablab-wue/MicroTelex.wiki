@@ -12,7 +12,7 @@ The ESP part and the teletype part are fully isolated from each other.
 
 If need a relay to power on the teletype motor, use relay transistor parts from schematic above.
 
-*Status: tested and working*
+> __*Status: tested and working*__
   
 <img src="img/E_LOOP_SCL_STD.png" width="599px">  
 
@@ -45,5 +45,6 @@ If need a relay to power on the teletype motor, use relay transistor parts from 
 #### PCB Layout Example
 
 ![](img/IMG_0040.jpg)
+
 ![](img/IMG_0014.jpg)
 ![](img/IMG_0016.jpg)

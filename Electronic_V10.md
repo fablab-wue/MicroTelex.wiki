@@ -12,7 +12,7 @@ The hack with the diodes is to loop back typed characters to FS200 (local echo).
 
 For FS200Z / FS220Z images see [johanneskok.com](https://johanneskok.com/collection_rtty/FS200/examples/gallery-in-page.html)
 
-*Status: partly tested*
+> __*Status: partly tested*__
   
 <img src="img/E_V10.png" width="484px">  
 

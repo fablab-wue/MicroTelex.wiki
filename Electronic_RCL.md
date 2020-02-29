@@ -6,7 +6,7 @@ This example gives a full implementation of a TW39 interface with current loop r
 
 Only a power supply with 5V and >60V is needed. The 3V3 comes from the ESP board itself.
 
-*Status: tested and working*
+> __*Status: tested and working*__
   
 <img src="img/E_LOOP_REG.png" width="578px">  
 
