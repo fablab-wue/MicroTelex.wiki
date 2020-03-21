@@ -1,4 +1,4 @@
-# ○○○⦁○○ MicroTelex ○○○⦁○○
+# ➎➍➌•➋➊ _MicroTelex_
 
 ![](img/IMG_0001.jpg)
 
