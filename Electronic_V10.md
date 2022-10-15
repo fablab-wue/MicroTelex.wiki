@@ -1,5 +1,9 @@
 # Teletype Electronic
 
+> IMPORTANT! This schematic does not work without additional diodes!
+New schematic is coming soon...
+
+
 ### V.10 Interface for TeKaDe FS200 / FS220
 
 Interfacing to V.10 is simpler to build because only a 5 volt power supply is needed.

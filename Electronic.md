@@ -39,10 +39,8 @@ ___
 
 [Details...](Electronic_V10)
 
-IMPORTANT! This schematic does not work without additional diodes!
+> IMPORTANT! This schematic does not work without additional diodes!
 New schematic is coming soon...
-
-<img src="img/E_V10.png" width="242px">  
 
 ___
 
@@ -50,7 +48,7 @@ ___
 
 [Details...](Electronic_AGT)
 
-<img src="img/E_V10.png" width="242px">  
+<img src="img/AGT_pulsing.png" width="242px">  
 
 ___
 
