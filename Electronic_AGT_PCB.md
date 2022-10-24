@@ -85,6 +85,7 @@ For powering a bigger uC (like RPi) it is recommended to use the voltage before 
 | Pin | Signal | Name | Comment |
 | --- | --- | --- | --- |
 | 2, 4 | +5V | 5V | 
+| 1, 17 | +3.3V | 3V3 | 
 | 6, 9, 14, 20, 25, 30, 34, 39 | GND | GND | 
 | 11 | TXD | GPIO17 | Send data
 | 13 | RXD | GPIO27 | Receive data
@@ -109,6 +110,7 @@ https://www.elektronik-kompendium.de/sites/raspberry-pi/2611051.htm
 | Pin | Signal | Name | Comment |
 | --- | --- | --- | --- |
 | 39 | +5V | VSYS | 
+| 36 | +3.3V | 3V3 | 
 | 3, 8, 13, 18, 23, 28, 33, 38 | GND | GND | 
 | 21, ? | TXD | GPIO16 | Send data
 | 22, ? | RXD | GPIO17 | Receive data
@@ -137,6 +139,7 @@ https://www.mischianti.org/2021/07/17/esp32-devkitc-v4-high-resolution-pinout-an
 | Pin | Signal | Name | Comment |
 | --- | --- | --- | --- |
 |  | +5V | 5V | 
+|  | +3.3V | 3V3 | 
 |  | GND | GND | 
 | ? | TXD | GPIO? | Send data
 | ? | RXD | GPIO? | Receive data
@@ -162,6 +165,7 @@ https://docs.m5stack.com/en/core/atom_lite
 | Pin | Signal | Name | Comment |
 | --- | --- | --- | --- |
 |  | +5V | VSYS | 
+|  | +3.3V | 3V3 | 
 |  | GND | GND | 
 |  | TXD | G22 | Send data
 |  | RXD | G19 | Receive data
@@ -172,5 +176,63 @@ https://docs.m5stack.com/en/core/atom_lite
 
 ? = any GPIO
 
+##### CH340-Interface
+
+
+| Pin | Signal | Name | Comment |
+| --- | --- | --- | --- |
+|  | GND | GND | 
+|  | TXD | TXD | Send data
+|  | RXD | RXD | Receive data
+|  | POL | ? | Polarity change 
+|  | POW | ? | Power saving relay/SSR
+
+? = control pins DTR, CTS, RTS, 
+
+### Additional Connectors
+
+##### I2C
+
+Groove-pinout with JST 2mm
+
+| Pin | Signal | Comment |
+| --- | --- | --- |
+| 1 | GND | GND | 
+| 2 | +5V | 5V | 
+| 3 | I2C_SCL |  | 
+| 4 | I2C_SDA |  |
+
+##### Power Saving Relay/SSR
+
+PSK or Std 2,54
+
+| Pin | Signal | Comment |
+| --- | --- | --- |
+| 1 | GND | GND | 
+| 2 | Relay | Switched 12V max ?mA| 
+
+##### Buttons
+
+PSK or Std 2,54
+
+| Pin | Signal | Comment |
+| --- | --- | --- |
+| 1 | GND | GND | 
+| 2 | Button 1 | Switched to GND| 
+| 3 | Button 2 | Switched to GND| 
+| 4 | Button 3 | Switched to GND| 
+| 5 | Button 4 | Switched to GND| 
+
+##### Status LED
+
+Duo-LED with common cathode
+
+PSK or Std 2,54
+
+| Pin | Signal | Comment |
+| --- | --- | --- |
+| 1 | GND | GND | 
+| 2 | LED_R | | 
+| 3 | LED_G | | 
 
 
