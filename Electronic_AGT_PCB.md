@@ -67,14 +67,14 @@ For powering a bigger uC (like RPi) it is recommended to use the voltage before 
 ##### Connector SEU
 
 | Pin | Cable Color | SEU Name | Comment |
-| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- |
 | 3 | wt | b | connected to ADo8-cable pin 1
 | 2 | br | a | connected to ADo8-cable pin 4
 | 4 | gn | T0 | GND
 | 9 | ye | T+ | 12V
 | 11 | gy |T- | GND
 | 12 | rs | Dan | AGT_RX - from AGT to uC (pullup resistor of 5.6kOhm to 12V)
-| 15 | bl | Dab | AGT_TX - from uC to AGT
+| 15 | bl | Dab | AGT_TX - from uC to AGT (pullup resistor of ?kOhm to 12V)
 | 17 | rd | B+ | 12V 
 | 19 | bk | B0 | GND
 
@@ -82,8 +82,8 @@ For powering a bigger uC (like RPi) it is recommended to use the voltage before 
 
 ##### Raspberry Pi (1, 2, 3A, 3B, Zero, Zero W, Zero 2W)
 
-| Pin | Signal | Name | GPIO | Comment |
-| --- | --- | --- | --- | --- | --- |
+| Pin | Signal | Name | Comment |
+| --- | --- | --- | --- |
 | 2, 4 | +5V | 5V | 
 | 6, 9, 14, 20, 25, 30, 34, 39 | GND | GND | 
 | 11 | TXD | GPIO17 | Send data
@@ -106,8 +106,8 @@ https://www.elektronik-kompendium.de/sites/raspberry-pi/2611051.htm
 
 <img src="https://www.elektronik-kompendium.de/sites/raspberry-pi/bilder/raspberry-pi-pico-gpio.png" width="640px">
 
-| Pin | Signal | Name | GPIO | Comment |
-| --- | --- | --- | --- | --- | --- |
+| Pin | Signal | Name | Comment |
+| --- | --- | --- | --- |
 | 39 | +5V | VSYS | 
 | 3, 8, 13, 18, 23, 28, 33, 38 | GND | GND | 
 | 21, ? | TXD | GPIO16 | Send data
@@ -134,8 +134,8 @@ https://www.mischianti.org/2021/07/17/esp32-devkitc-v4-high-resolution-pinout-an
 
 <img src="https://www.mischianti.org/wp-content/uploads/2021/07/ESP32-DEV-KIT-DevKitC-v4-pinout-mischianti.png" width="640px">
 
-| Pin | Signal | Name | GPIO | Comment |
-| --- | --- | --- | --- | --- | --- |
+| Pin | Signal | Name | Comment |
+| --- | --- | --- | --- |
 |  | +5V | 5V | 
 |  | GND | GND | 
 | ? | TXD | GPIO? | Send data
@@ -159,8 +159,8 @@ https://docs.m5stack.com/en/core/atom_lite
 
 <img src="https://static-cdn.m5stack.com/resource/docs/products/core/atom_lite/atom_lite_map_01.webp" width="640px">
 
-| Pin | Signal | Name | GPIO | Comment |
-| --- | --- | --- | --- | --- | --- |
+| Pin | Signal | Name | Comment |
+| --- | --- | --- | --- |
 |  | +5V | VSYS | 
 |  | GND | GND | 
 |  | TXD | G22 | Send data
