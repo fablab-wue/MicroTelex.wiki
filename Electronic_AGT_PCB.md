@@ -1,6 +1,6 @@
 # Austrian AGT Board for TW39
 
-<img src="xxx" width="640px">
+<img src="https://telexforum.de/download/file.php?id=4719&t=1" width="640px">
 
 For details of the re-engineering see [Electronic_AGT](Electronic_AGT)
 
@@ -78,6 +78,8 @@ For powering a bigger uC (like RPi) it is recommended to use the voltage before 
 | 17 | rd | B+ | 12V 
 | 19 | bk | B0 | GND
 
+> Note: The original SEU-card uses 21 of the 31 pins
+
 ### Processors
 
 ##### Raspberry Pi (1, 2, 3A, 3B, Zero, Zero W, Zero 2W)
@@ -98,6 +100,7 @@ For powering a bigger uC (like RPi) it is recommended to use the voltage before 
 | 26 | BT1 | GPIO7 | Button 1
 | 29 | BT1 | GPIO5 | Button 1
 | 31 | BT1 | GPIO6 | Button 1
+| 23 | AUX | GPIO11 | Auxiliary output
 | 5 | I2C_SCL | GPIO3 | 
 | 3 | I2C_SDA | GPIO2 |
 
@@ -112,21 +115,18 @@ https://www.elektronik-kompendium.de/sites/raspberry-pi/2611051.htm
 | 39 | +5V | VSYS | 
 | 36 | +3.3V | 3V3 | 
 | 3, 8, 13, 18, 23, 28, 33, 38 | GND | GND | 
-| 21, ? | TXD | GPIO16 | Send data
-| 22, ? | RXD | GPIO17 | Receive data
-| 20, ? | POL | GPIO15 | Polarity change 
-| 19, ? | POW | GPIO14 | Power saving relay/SSR
+| 26 | TXD | GPIO20 | Send data
+| 27 | RXD | GPIO21 | Receive data
+| 29 | POL | GPIO22 | Polarity change 
+| 31 | POW | GPIO26 | Power saving relay/SSR
 | ? | LED_R | GPIO? | Duo-LED status
 | ? | LED_G | GPIO? | Duo-LED status
 | ? | BT1 | GPIO? | Button 1
 | ? | BT1 | GPIO? | Button 1
 | ? | BT1 | GPIO? | Button 1
 | ? | BT1 | GPIO? | Button 1
-| 25, ?x | I2C_SCL | GPI19 | 
-| 24, ?x | I2C_SDA | GPI18 |
-
-? = any GPIO
-?x = any I2C port
+| 25 | I2C_SCL | GPI19 | 
+| 24 | I2C_SDA | GPI18 |
 
 ##### ESP32 DevKitC V4
 
@@ -138,12 +138,12 @@ https://www.mischianti.org/2021/07/17/esp32-devkitc-v4-high-resolution-pinout-an
 
 | Pin | Signal | Name | Comment |
 | --- | --- | --- | --- |
-|  | +5V | 5V | 
-|  | +3.3V | 3V3 | 
-|  | GND | GND | 
-| ? | TXD | GPIO? | Send data
-| ? | RXD | GPIO? | Receive data
-| ? | POL | GPIO? | Polarity change 
+| 19 | +5V | 5V | 
+| 1 | +3.3V | 3V3 | 
+| 14, 20, 26 | GND | GND | 
+| 32 | TXD | GPIO4 | Send data
+| 30 | RXD | GPIO17 | Receive data
+| 31 | POL | GPIO16 | Polarity change 
 | ? | POW | GPIO? | Power saving relay/SSR
 | ? | LED_R | GPIO? | Duo-LED status
 | ? | LED_G | GPIO? | Duo-LED status
@@ -151,8 +151,8 @@ https://www.mischianti.org/2021/07/17/esp32-devkitc-v4-high-resolution-pinout-an
 | ? | BT1 | GPIO? | Button 1
 | ? | BT1 | GPIO? | Button 1
 | ? | BT1 | GPIO? | Button 1
-| ? | I2C_SCL | GPI19 | 
-| ? | I2C_SDA | GPI18 |
+| 27 | I2C_SCL | GPI19 | 
+| 28 | I2C_SDA | GPI18 |
 
 ? = any GPIO of: 4, 5, 13, 16...33, (34...39 input only, no pullup)
 
@@ -164,28 +164,26 @@ https://docs.m5stack.com/en/core/atom_lite
 
 | Pin | Signal | Name | Comment |
 | --- | --- | --- | --- |
-|  | +5V | VSYS | 
-|  | +3.3V | 3V3 | 
-|  | GND | GND | 
-|  | TXD | G22 | Send data
-|  | RXD | G19 | Receive data
-|  | POL | G23 | Polarity change 
-|  | POW | G33 | Power saving relay/SSR
-|  | I2C_SCL | G21 | 
-|  | I2C_SDA | G25 |
-
-? = any GPIO
+| 8 | +5V | 5V | 
+| 1 | +3.3V | 3V3 | 
+| 9 | GND | GND | 
+| 5 | TXD | G33 | Send data
+| 4 | RXD | G23 | Receive data
+| 3 | POL | G19 | Polarity change 
+| 2 | POW | G22 | Power saving relay/SSR
+| 6 | I2C_SCL | G21 | 
+| 7 | I2C_SDA | G25 |
 
 ##### CH340-Interface
 
 
 | Pin | Signal | Name | Comment |
 | --- | --- | --- | --- |
-|  | GND | GND | 
-|  | TXD | TXD | Send data
-|  | RXD | RXD | Receive data
-|  | POL | ? | Polarity change 
-|  | POW | ? | Power saving relay/SSR
+| 1 | GND | GND | 
+| 3 | TXD | TXD | Send data
+| 2 | RXD | RXD | Receive data
+| 4 | POL | ? | Polarity change 
+| 5 | POW | ? | Power saving relay/SSR
 
 ? = control pins DTR, CTS, RTS, 
 
