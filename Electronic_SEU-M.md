@@ -35,13 +35,13 @@ Depending on the place of use, 2 alternative level converters are provided:
 - Connector for special things (13 GPIOs) - only RPi
 
 ##### The SEU-M board is tested on:
-Ö-AGT+T68d: successfully tested with RPi Zero W, RPi 1B, RPi 2B [JK]
-Ö-AGT+FSG+LO15: successfully tested with RPi Zero W [JK]
-Ö-AGT+T37: successfully tested with RPi 1B [WolfHenk]
-LO2000: successfully tested with RPi Zero W, RPi 1B @ 100 Baud [JK]
-LO2001ESR: successfully tested with RPi 1B @ 50 Baud [Simon]
-LO3000: not tested yet, Dimensions checked – RPi 1, 2, 3
-T1000S: not tested yet
+- Ö-AGT+T68d: successfully tested with RPi Zero W, RPi 1B, RPi 2B [JK]
+- Ö-AGT+FSG+LO15: successfully tested with RPi Zero W [JK]
+- Ö-AGT+T37: successfully tested with RPi 1B [WolfHenk]
+- LO2000: successfully tested with RPi Zero W, RPi 1B @ 100 Baud [JK]
+- LO2001ESR: successfully tested with RPi 1B @ 50 Baud [Simon]
+- LO3000: not tested yet, Dimensions checked – RPi 1, 2, 3
+- T1000S: not tested yet
 
 ## Power
 
