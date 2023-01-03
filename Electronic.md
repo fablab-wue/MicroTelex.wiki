@@ -52,6 +52,14 @@ ___
 
 ___
 
+### SEU-M-board for Ö-AGT and inside LO2000
+
+[Details...](Electronic_SEU-M)
+
+<img src="img/SEU-M_uC_zero.JPEG" width="242px">  
+
+___
+
 # Additional Electronic
 
 [Details...](Electronic_Add)
