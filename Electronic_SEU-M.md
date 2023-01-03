@@ -256,6 +256,8 @@ PSK or Std 2,54
 
 ### Power off button (only for RPi)
 
+> If you plan to use an RaspberryPi of any kind and plan not to power it up all the time, it is heavily recommended to use this option, to ensure to not mess up your SD-card, your linux-installation and last but not least your Pi.
+
 IMPORTANT: For using this functionality, it is important, to enable the "secure power off" feature of the RaspberryPi on first startup.
 First, navigate to `/boot/config.txt`, then insert the code-lines below in section "[all]" right at the bottom of the document:
 
