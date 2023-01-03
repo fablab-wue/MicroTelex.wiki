@@ -1,12 +1,14 @@
 # SEU-M-card
 
-<img src="img/SEU-M_uC_base.JPEG" width="320px">
+<img src="img/SEU-M_uC_base.JPEG" width="640px">
 
 The SEU-M project was created to use the numerous Austrian AGTs (Ö-AGT) that are still available as a simple and inexpensive interface to TW39-teletypes. The name 'SEU' (German: Sende-Empfangs-Umsetzer) is based on the SEU-B-cards, which is built into the modern electronic teletype (ED1000). The 'M' stands for MicroController.
 
 SEU-M is a circuit board that can simply be plugged into an Ö-AGT - and you already have a complete interface between your teletype and the i-Telex network. The card can also replace an SEU-B card in an ED1000-teletype (Lorenz LO2000, LO2001, LO3000) and fulfill all station (VSt) tasks. The board is intended to accommodate various microcontrollers up to the Raspberry Pi.
 
-Software and hardware for this project are open source and open hardware.
+Software and hardware for this project are open source and open hardware (see links at end of page).
+
+<img src="img/SEU-M_1.04.svg" width="640px">
 
 ## Overview
 
@@ -462,3 +464,19 @@ The SEU-M card and the Raspberry are supplied with power via the LO2000.
 <img src="img/SEU-M_LO_100Bd_2.jpeg" width="320px">
 
 With the SEU-M card as a controller, the LO2000 can also be operated with 75 or 100 baud. In the LO2000, only the DIP switch (light blue) on the LP9 needs to be changed (both switches for 100Bd).
+
+
+---
+
+
+# Links
+
+- Schematics (PDF): https://github.com/fablab-wue/piTelex.supplement/blob/master/PCB_KiCad/SEU-M_1.04/PDF/SEU-M_1.04.pdf
+- Board-Layout (KiCad): https://github.com/fablab-wue/piTelex.supplement/tree/master/PCB_KiCad/SEU-M_1.04
+- piTelex (Experimentel-Branch): https://github.com/fablab-wue/piTelex/tree/ExperimentalFeatures-2022-01
+- Ö-AGT-Hack: https://github.com/fablab-wue/piTelex/tree/ExperimentalFeatures-2022-01
+- SEU_M / Ö-AGT in i-Telex Forum (German language): 
+  - https://telexforum.de/viewtopic.php?t=1872
+  - https://telexforum.de/viewtopic.php?t=4053
+  - https://telexforum.de/viewtopic.php?t=4054
+  - https://telexforum.de/viewtopic.php?t=4055
