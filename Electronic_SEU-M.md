@@ -61,7 +61,7 @@ The SEU-M card is therefore a good platform for experimenting with a microcontro
 
 <img src="img/SEU-M_uC_RPi.JPEG" width="320px">
 <img src="img/SEU-M_26.JPEG" width="320px">
-<img src="img/SEU-M_uC_zero.JPEG" width="320px">
+<img src="img/SEU-M_uC_Zero.JPEG" width="320px">
 
 All Raspberry Pis (RPi) can be plugged in.
 In many hobbyist drawers there is still an RPi 1B that can no longer be used for anything else. This is still very well suited for use on the SEU-M card.
@@ -458,7 +458,7 @@ The SEU-M card and the Raspberry are supplied with power via the LO2000.
 
 ## 100 Baud
 
-<img src="img/SEU-M_LO_100Bd_1.JPEG" width="320px">
-<img src="img/SEU-M_LO_100Bd_2.JPEG" width="320px">
+<img src="img/SEU-M_LO_100Bd_1.jpeg" width="320px">
+<img src="img/SEU-M_LO_100Bd_2.jpeg" width="320px">
 
 With the SEU-M card as a controller, the LO2000 can also be operated with 75 or 100 baud. In the LO2000, only the DIP switch (light blue) on the LP9 needs to be changed (both switches for 100Bd).

@@ -56,7 +56,7 @@ ___
 
 [Details...](Electronic_SEU-M)
 
-<img src="img/SEU-M_uC_zero.JPEG" width="242px">  
+<img src="img/SEU-M_uC_Zero.JPEG" width="242px">  
 
 ___
 
