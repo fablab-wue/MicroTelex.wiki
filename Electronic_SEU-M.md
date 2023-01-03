@@ -256,6 +256,12 @@ PSK or Std 2,54
 
 ### Power off button (only for RPi)
 
+For using this functionality, it is important, to enable the secure power off feature of the RawspberryPi on first startup.
+First, navigate to /boot/config.txt, then insert the below mentioned code-lines in section "[all]" right at the bottom of the document:
+`# Shutdown-button
+dtoverlay=gpio-shutdown,gpio_pin=21
+`
+
 PSK or Std 2,54
 
 | Pin | Signal | Comment |
