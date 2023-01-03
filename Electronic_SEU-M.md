@@ -13,26 +13,26 @@ Software and hardware for this project are open source and open hardware.
 There are two alternative configurations and some options on the card.
 Depending on the place of use, 2 alternative level converters are provided:
 
-• ULN2003 or ULN2803 with 0…12V level for Ö-AGT
-• MC1488 and MC1489 with RS232 level (+/-12V) for LO2000, LO2001, LO3000, T1000S
+- ULN2003 or ULN2803 with 0…12V level for Ö-AGT
+- MC1488 and MC1489 with RS232 level (+/-12V) for LO2000, LO2001, LO3000, T1000S
 
 ##### For the following MicroController are direct places (Pins) available:
-• Raspberry Pi (1, 2, 3, Zero (W))
-• ESP32 DevKitC V4
-• Raspberry Pico (W)
-• M5Stack ATOM
-• WeMos D1 mini (pro)
-• (Other Controllers or CH340 interface)
+- Raspberry Pi (1, 2, 3, Zero (W))
+- ESP32 DevKitC V4
+- Raspberry Pico (W)
+- M5Stack ATOM
+- WeMos D1 mini (pro)
+- (Other Controllers or CH340 interface)
 
 ##### The board also supports
-• 4 user button with longer cables (max. 2m)
-• 1 user button with short cable (max. 0.2m) - only RPi
-• I2C (e.g. display)
-• Power relay/SSR
-• Aux relay/SSR
-• LEDs for 5V, TXD and RXD
-• Connector for NeoPixel (WS2812) - only RPi
-• Connector for special things (13 GPIOs) - only RPi
+- 4 user button with longer cables (max. 2m)
+- 1 user button with short cable (max. 0.2m) - only RPi
+- I2C (e.g. display)
+- Power relay/SSR
+- Aux relay/SSR
+- LEDs for 5V, TXD and RXD
+- Connector for NeoPixel (WS2812) - only RPi
+- Connector for special things (13 GPIOs) - only RPi
 
 ##### The SEU-M board is tested on:
 Ö-AGT+T68d: successfully tested with RPi Zero W, RPi 1B, RPi 2B [JK]
@@ -314,13 +314,13 @@ For powering a bigger uC (like RPi) it is recommended to use the voltage before 
 
 ## Power consumptions
 
-Ö-AGT (without all): 3,8W
-Ö-AGT + SEU-M + RPi1 (Ruhemodus): 7,5W
-Ö-AGT + SEU-M + RPi1 (Schreibmodus): 10,0W
-Ö-AGT + SEU-M + RPiZeroW (Ruhemodus): 6,2W
-Ö-AGT + SEU-M + RPiZeroW (Schreibmodus): 11,7W
-Ö-AGT + SEU-M + RPi2B (Ruhemodus): 6,0W
-Ö-AGT + SEU-M + RPi2B (Schreibmodus): 11,0W
+- Ö-AGT (without all): 3,8W
+- Ö-AGT + SEU-M + RPi1 (Ruhemodus): 7,5W
+- Ö-AGT + SEU-M + RPi1 (Schreibmodus): 10,0W
+- Ö-AGT + SEU-M + RPiZeroW (Ruhemodus): 6,2W
+- Ö-AGT + SEU-M + RPiZeroW (Schreibmodus): 11,7W
+- Ö-AGT + SEU-M + RPi2B (Ruhemodus): 6,0W
+- Ö-AGT + SEU-M + RPi2B (Schreibmodus): 11,0W
 
 ## Optional power saving circuit
 
@@ -403,10 +403,10 @@ If the Ö-AGT is to be expanded to include a power-saving circuit, only a solid-
 Research has shown that the SEU-B cards (ED1000, Germany) as well as the SES-B cards (V.21, Austria) communicate with RS232 levels (+/-12V). Also implemented in the LO2000, LO2001, LO3000, T1000S.
 So it makes sense to talk directly to the teletype without going through a SEU or SES card. This was also successfully possible with a USB serial adapter.
 The protocol used corresponds to that of the ED1000 standard:
-• TXD High with pulses: write mode / communication
-• TXD permanently low: sleep mode, engine off
-• RXD permanently LOW: FS in sleep mode
-• RXD High: FS wants to dial
+- TXD High with pulses: write mode / communication
+- TXD permanently low: sleep mode, engine off
+- RXD permanently LOW: FS in sleep mode
+- RXD High: FS wants to dial
 (Exact procedure see i-Telex-Wiki - ED1000)
 
 If you are in the process of laying out a board anyway, it makes sense to provide the drivers for RS232 right away. In this way, the SEU-M card can be plugged directly into the LO2000 with an alternative configuration (telex.json) instead of a classic SEU card.
